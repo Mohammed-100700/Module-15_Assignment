@@ -1,0 +1,9 @@
+pandas
+sqlalchemy
+openai
+langchain
+langchain-community
+langchain-openai
+tiktoken
+tavily-python
+python-dotenv
